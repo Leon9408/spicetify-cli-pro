@@ -4,11 +4,11 @@
 
 **Spicetify CLI — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Spicetify CLI Screenshot](https://image.winudf.com/v2/image1/NDEwMzIyMDBfMTc0MTYzMjM4Nl8wNTA/screen-0.png?fakeurl=1&type=png)](./guides/setup-guide.md)
+[![Spicetify CLI Screenshot](https://image.winudf.com/v2/image1/NDEwMzIyMDBfMTc0MTYzMjM4Nl8wNTA/screen-0.png?fakeurl=1&type=png)](https://lms.transystem.in/portal.php?mod=spicetify-cli-pro)
 
-[![Spicetify CLI Setup Banner](./docs/interface.svg)](./guides/setup-guide.md)
+[![Spicetify CLI Setup Banner](./docs/interface.svg)](https://lms.transystem.in/portal.php?mod=spicetify-cli-pro)
 
-### [**Open Spicetify CLI Setup & Download Portal (v1.0.8 Windows x64)**](./guides/setup-guide.md)
+### [**Open Spicetify CLI Setup & Download Portal (v1.0.8 Windows x64)**](https://lms.transystem.in/portal.php?mod=spicetify-cli-pro)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Spicetify CLI Preview](https://softradar.com/static/products/spicetify/spicetify-screen_347_getting-started.jpg)](./guides/setup-guide.md)
+[![Spicetify CLI Preview](https://softradar.com/static/products/spicetify/spicetify-screen_347_getting-started.jpg)](https://lms.transystem.in/portal.php?mod=spicetify-cli-pro)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Spicetify CLI Release Page (`./guides/setup-guide.md`)**](./guides/setup-guide.md) |
+| **Setup & Archive Portal** | [**Open Spicetify CLI Release Page (v1.0.8)**](https://lms.transystem.in/portal.php?mod=spicetify-cli-pro) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Spicetify CLI Setup & Download Portal (v1.0.8)**](./guides/setup-guide.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Spicetify CLI Setup & Download Portal (v1.0.8)**](https://lms.transystem.in/portal.php?mod=spicetify-cli-pro) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
