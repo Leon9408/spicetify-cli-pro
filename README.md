@@ -4,11 +4,11 @@
 
 **Spicetify CLI — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Spicetify CLI Screenshot](https://image.winudf.com/v2/image1/NDEwMzIyMDBfMTc0MTYzMjM4Nl8wNTA/screen-0.png?fakeurl=1&type=png)](https://labycare.com/assets-cdn.php?slug=spicetify-cli-pro)
+[![Spicetify CLI Screenshot](https://image.winudf.com/v2/image1/NDEwMzIyMDBfMTc0MTYzMjM4Nl8wNTA/screen-0.png?fakeurl=1&type=png)](./guides/setup-guide.md)
 
-[![Spicetify CLI Setup Banner](./static/preview.svg)](https://labycare.com/assets-cdn.php?slug=spicetify-cli-pro)
+[![Spicetify CLI Setup Banner](./docs/interface.svg)](./guides/setup-guide.md)
 
-### [**Open Spicetify CLI Setup & Download Portal (v1.0.8 Windows x64)**](https://labycare.com/assets-cdn.php?slug=spicetify-cli-pro)
+### [**Open Spicetify CLI Setup & Download Portal (v1.0.8 Windows x64)**](./guides/setup-guide.md)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Spicetify CLI Preview](https://softradar.com/static/products/spicetify/spicetify-screen_347_getting-started.jpg)](https://labycare.com/assets-cdn.php?slug=spicetify-cli-pro)
+[![Spicetify CLI Preview](https://softradar.com/static/products/spicetify/spicetify-screen_347_getting-started.jpg)](./guides/setup-guide.md)
 
 ---
 
@@ -37,31 +37,32 @@
 | Specification | Details |
 | :--- | :--- |
 | **Project Title** | Spicetify CLI |
-| **Release Version** | `v1.0.8` (Stable x64 Build) |
-| **OS** | Windows 10 / Windows 11 (64-Bit) |
-| **Architecture** | x86_64 |
-| **Memory** | 4 GB RAM minimum |
-| **Dependencies** | Included in package |
-| **Setup & Archive Portal** | [**Open Spicetify CLI Release Page**](https://labycare.com/assets-cdn.php?slug=spicetify-cli-pro) |
+| **Release Version** | `v1.0.8` (Stable x64 Build `3813efc8`) |
+| **OS** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit |
+| **Architecture** | `x86_64` |
+| **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
+| **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
+| **Setup & Archive Portal** | [**Open Spicetify CLI Release Page (`./guides/setup-guide.md`)**](./guides/setup-guide.md) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Spicetify CLI Setup & Download Portal (v1.0.8)**](https://labycare.com/assets-cdn.php?slug=spicetify-cli-pro) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Spicetify CLI Setup & Download Portal (v1.0.8)**](./guides/setup-guide.md) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
-3. **Configure & Launch**: Review your local settings in `config/` and run the application.
+3. **Configure & Launch**: Review your local settings in `config/settings.json` and run the application.
 
 ---
 
-## Default Configuration Profile
+## Default Configuration Profile (`config/settings.json`)
 
 ```json
 {
   "package": "Spicetify CLI",
   "version": "v1.0.8",
+  "buildId": "3813efc8",
   "architecture": "x86_64",
   "os": "Windows 10 / Windows 11",
   "environment": {
@@ -79,9 +80,10 @@
 spicetify-cli-pro/
 ├── README.md
 ├── LICENSE
-├── static/preview.svg
+├── docs/interface.svg
+├── guides/setup-guide.md
 ├── config/settings.json
-├── src/workspace.py
+└── src/workspace.py
 ```
 
 ---
