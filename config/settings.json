@@ -1,0 +1,12 @@
+{
+  "package": "Spicetify CLI",
+  "version": "v1.0.8",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
